@@ -2,8 +2,8 @@
 
 This repo is just multi-seed and single-seed testing, run in a Kaggle notebook and a Google Colab (Colaboratory) notebook.
 
-- **Google Colab** — the ablation study notebook; it also does the training and the final estimations.
-- **Kaggle** — handles the other miscellaneous stuff.
+- **Google Colab** — the ablation study notebook; it also does the training and the final estimations. (runs seed 43, 44). 
+- **Kaggle** — handles the other miscellaneous stuff runs seed 42. 
 
 ## Single-seed (42) output models
 
